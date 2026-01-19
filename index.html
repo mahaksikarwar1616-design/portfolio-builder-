@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio Builder</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Portfolio Builder</h1>
+  <p>Create a professional portfolio instantly</p>
+</header>
+
+<div class="container">
+
+  <div class="form-panel">
+    <h2>User Information</h2>
+
+    <label>Profile Image</label>
+    <input type="file" id="imageInput" accept="image/*">
+
+    <label>Name</label>
+    <input type="text" id="name">
+
+    <label>Professional Title</label>
+    <input type="text" id="role">
+
+    <label>About</label>
+    <textarea id="about"></textarea>
+
+    <label>Skills (comma separated)</label>
+    <input type="text" id="skills">
+
+    <label>Projects</label>
+    <textarea id="projects"></textarea>
+
+    <label>Email</label>
+    <input type="email" id="email">
+
+    <label>Template</label>
+    <select id="template">
+      <option value="template1">Corporate Light</option>
+      <option value="template2">Executive Dark</option>
+      <option value="template3">Creative Soft</option>
+      <option value="template4">Minimal Serif</option>
+    </select>
+
+    <button onclick="downloadPortfolio()">Download Portfolio</button>
+  </div>
+
+  
+  <div class="preview-panel template1" id="preview">
+
+    <div class="hero">
+      <img id="p-image" src="" alt="Profile Image">
+      <h2 id="p-name">Your Name</h2>
+      <span id="p-role">Professional Title</span>
+    </div>
+
+    <section>
+      <h3>Profile</h3>
+      <p id="p-about"></p>
+    </section>
+
+    <section>
+      <h3>Skills</h3>
+      <ul id="p-skills"></ul>
+    </section>
+
+    <section>
+      <h3>Projects</h3>
+      <p id="p-projects"></p>
+    </section>
+
+    <section>
+      <h3>Contact</h3>
+      <p id="p-email"></p>
+    </section>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
